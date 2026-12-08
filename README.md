@@ -100,9 +100,16 @@ Producto registrado correctamente.
 
 Agregué en la carpeta `capturas/` las imágenes de la ejecución y las enlacé aquí:
 
-![Creación de los tres objetos](capturas/01_objetos.png)
-![Operaciones válidas](capturas/02_validas.png)
-![Pruebas inválidas](capturas/03_invalidas.png)
+<img width="1917" height="972" alt="Screenshot 2026-12-07 223353" src="https://github.com/user-attachments/assets/2f2cf1cc-6d34-4344-8a15-180c385c6608" />
+<img width="1917" height="400" alt="Screenshot 2026-12-07 223102" src="https://github.com/user-attachments/assets/77f49fac-18f9-42f7-8f67-5e6a32b3d104" />
+<img width="1917" height="860" alt="Screenshot 2026-12-07 222933" src="https://github.com/user-attachments/assets/6502e9dc-64c1-47ba-b615-42e40f2c801a" />
+<img width="1917" height="915" alt="Screenshot 2026-12-07 222605" src="https://github.com/user-attachments/assets/f4292509-2eb1-48d7-8ecf-25fe168847c5" />
+<img width="1917" height="782" alt="Screenshot 2026-12-07 222515" src="https://github.com/user-attachments/assets/97298c1a-956b-4983-801c-aed347a951e2" />
+<img width="1917" height="995" alt="Screenshot 2026-12-07 222253" src="https://github.com/user-attachments/assets/eeed4e92-a8b3-4d2e-9832-e84b68df7d91" />
+<img width="1917" height="997" alt="Screenshot 2026-12-07 221638" src="https://github.com/user-attachments/assets/c3562468-7528-431c-8cde-759caedd40ac" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-07 214837" src="https://github.com/user-attachments/assets/7895c765-ac74-4198-8630-2fd8ad2b22a7" />
+<img width="1307" height="151" alt="Screenshot 2026-12-07 223810" src="https://github.com/user-attachments/assets/5cf9f66e-46dd-42fc-90d6-083eef6a5851" />
+
 
 ## Preguntas de reflexión
 
