@@ -2,7 +2,7 @@
 
 **Asignatura:** Desarrollo de Aplicaciones y Sistemas de Información
 **Profesor:** Gamalier Reyes
-**Integrantes:**
+**Estudiante:**
 - Gregory Emanuel Zorrilla Ramos (No. de lista 19)
 
 ## Descripción
