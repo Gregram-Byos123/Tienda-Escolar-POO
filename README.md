@@ -98,7 +98,7 @@ Producto registrado correctamente.
 
 ## Capturas de las pruebas
 
-Agregar en la carpeta `capturas/` las imágenes de la ejecución y enlazarlas aquí:
+Agregué en la carpeta `capturas/` las imágenes de la ejecución y las enlacé aquí:
 
 ![Creación de los tres objetos](capturas/01_objetos.png)
 ![Operaciones válidas](capturas/02_validas.png)
