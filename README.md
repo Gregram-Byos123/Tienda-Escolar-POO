@@ -4,7 +4,6 @@
 **Profesor:** Gamalier Reyes
 **Integrantes:**
 - Gregory Emanuel Zorrilla Ramos (No. de lista 19)
-- (Nombre del segundo integrante)
 
 ## Descripción
 
